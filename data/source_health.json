@@ -6,7 +6,7 @@
     "ok": true,
     "status": 200,
     "note": "静态抓取成功",
-    "candidates": 3
+    "candidates": 4
   },
   {
     "name": "中国东方航空",
@@ -788,7 +788,7 @@
     "method": "static",
     "ok": true,
     "status": 200,
-    "note": "静态抓取成功",
+    "note": "经阅读代理渲染",
     "candidates": 0
   }
 ]
