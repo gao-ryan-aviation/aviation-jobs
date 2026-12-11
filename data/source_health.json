@@ -6,7 +6,7 @@
     "ok": true,
     "status": 200,
     "note": "静态抓取成功",
-    "candidates": 6
+    "candidates": 5
   },
   {
     "name": "中国东方航空",
@@ -167,7 +167,7 @@
     "method": "js",
     "ok": true,
     "status": 200,
-    "note": "经阅读代理渲染",
+    "note": "抓取成功",
     "candidates": 0
   },
   {
@@ -201,9 +201,9 @@
     "name": "成都天府国际机场",
     "url": "http://www.cdairport.com/",
     "method": "static",
-    "ok": false,
-    "status": null,
-    "note": "HTTP 504",
+    "ok": true,
+    "status": 200,
+    "note": "静态抓取成功",
     "candidates": 0
   },
   {
@@ -570,9 +570,9 @@
     "name": "澳门国际机场",
     "url": "https://www.macau-airport.com/careers",
     "method": "js",
-    "ok": true,
-    "status": 200,
-    "note": "抓取成功",
+    "ok": false,
+    "status": null,
+    "note": "ReadTimeout: HTTPSConnectionPool(host='www.macau-airport.com', port=443): Read timed out. (re",
     "candidates": 0
   },
   {
@@ -788,7 +788,7 @@
     "method": "static",
     "ok": true,
     "status": 200,
-    "note": "经阅读代理渲染",
+    "note": "静态抓取成功",
     "candidates": 0
   }
 ]
