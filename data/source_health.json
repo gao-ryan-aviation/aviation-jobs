@@ -41,7 +41,7 @@
     "method": "js",
     "ok": true,
     "status": 200,
-    "note": "经阅读代理渲染",
+    "note": "抓取成功",
     "candidates": 0
   },
   {
@@ -192,9 +192,9 @@
     "name": "深圳宝安国际机场",
     "url": "https://www.szairport.com/",
     "method": "js",
-    "ok": false,
-    "status": null,
-    "note": "ReadTimeout: HTTPSConnectionPool(host='www.szairport.com', port=443): Read timed out. (read t",
+    "ok": true,
+    "status": 200,
+    "note": "抓取成功",
     "candidates": 0
   },
   {
@@ -291,9 +291,9 @@
     "name": "南京禄口国际机场",
     "url": "http://www.njairport.com/",
     "method": "js",
-    "ok": true,
-    "status": 200,
-    "note": "抓取成功",
+    "ok": false,
+    "status": null,
+    "note": "ConnectTimeout: HTTPConnectionPool(host='ibuyit.com', port=80): Max retries exceeded with url: /",
     "candidates": 0
   },
   {
@@ -392,7 +392,7 @@
     "method": "js",
     "ok": false,
     "status": null,
-    "note": "HTTP 403",
+    "note": "ReadTimeout: HTTPSConnectionPool(host='flyasiana.com', port=443): Read timed out. (read timeo",
     "candidates": 0
   },
   {
@@ -500,7 +500,7 @@
     "method": "js",
     "ok": true,
     "status": 200,
-    "note": "经阅读代理渲染",
+    "note": "抓取成功",
     "candidates": 0
   },
   {
@@ -509,7 +509,7 @@
     "method": "static",
     "ok": true,
     "status": 200,
-    "note": "经阅读代理渲染",
+    "note": "静态抓取成功",
     "candidates": 0
   },
   {
@@ -662,7 +662,7 @@
     "method": "js",
     "ok": false,
     "status": null,
-    "note": "HTTP 403",
+    "note": "ConnectionError: HTTPSConnectionPool(host='www.zurich-airport.com', port=443): Max retries exceed",
     "candidates": 0
   },
   {
@@ -750,9 +750,9 @@
     "name": "SATS",
     "url": "https://www.sats.com.sg/careers",
     "method": "js",
-    "ok": true,
-    "status": 200,
-    "note": "经阅读代理渲染",
+    "ok": false,
+    "status": null,
+    "note": "HTTP 403",
     "candidates": 0
   },
   {
@@ -768,9 +768,9 @@
     "name": "航空英才网",
     "url": "http://www.airyc.cn/",
     "method": "js",
-    "ok": true,
-    "status": 200,
-    "note": "抓取成功",
+    "ok": false,
+    "status": null,
+    "note": "HTTP 500",
     "candidates": 0
   },
   {
