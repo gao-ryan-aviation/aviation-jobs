@@ -30,9 +30,9 @@
     "name": "海南航空",
     "url": "https://www.hnair.com/",
     "method": "js",
-    "ok": false,
-    "status": null,
-    "note": "HTTP 405",
+    "ok": true,
+    "status": 200,
+    "note": "抓取成功",
     "candidates": 0
   },
   {
@@ -167,7 +167,7 @@
     "method": "js",
     "ok": true,
     "status": 200,
-    "note": "抓取成功",
+    "note": "经阅读代理渲染",
     "candidates": 0
   },
   {
@@ -228,10 +228,10 @@
     "name": "昆明长水国际机场",
     "url": "https://www.ynairport.com/zhaopin/index.jhtml",
     "method": "static",
-    "ok": true,
-    "status": 200,
-    "note": "静态抓取成功",
-    "candidates": 10
+    "ok": false,
+    "status": null,
+    "note": "ConnectTimeout: HTTPSConnectionPool(host='www.ynairport.com', port=443): Max retries exceeded wi",
+    "candidates": 0
   },
   {
     "name": "西安咸阳国际机场",
@@ -788,7 +788,7 @@
     "method": "static",
     "ok": true,
     "status": 200,
-    "note": "经阅读代理渲染",
+    "note": "静态抓取成功",
     "candidates": 0
   }
 ]
