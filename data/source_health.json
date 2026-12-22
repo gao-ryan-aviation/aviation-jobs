@@ -167,7 +167,7 @@
     "method": "js",
     "ok": true,
     "status": 200,
-    "note": "经阅读代理渲染",
+    "note": "抓取成功",
     "candidates": 0
   },
   {
@@ -228,10 +228,10 @@
     "name": "昆明长水国际机场",
     "url": "https://www.ynairport.com/zhaopin/index.jhtml",
     "method": "static",
-    "ok": false,
-    "status": null,
-    "note": "ConnectTimeout: HTTPSConnectionPool(host='www.ynairport.com', port=443): Max retries exceeded wi",
-    "candidates": 0
+    "ok": true,
+    "status": 200,
+    "note": "静态抓取成功",
+    "candidates": 10
   },
   {
     "name": "西安咸阳国际机场",
@@ -525,9 +525,9 @@
     "name": "土耳其货运",
     "url": "https://www.turkishcargo.com.tr/en/career",
     "method": "js",
-    "ok": false,
-    "status": null,
-    "note": "ConnectionError: HTTPSConnectionPool(host='www.turkishcargo.com.tr', port=443): Max retries excee",
+    "ok": true,
+    "status": 200,
+    "note": "抓取成功",
     "candidates": 0
   },
   {
@@ -788,7 +788,7 @@
     "method": "static",
     "ok": true,
     "status": 200,
-    "note": "经阅读代理渲染",
+    "note": "静态抓取成功",
     "candidates": 0
   }
 ]
