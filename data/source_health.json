@@ -111,9 +111,9 @@
     "name": "中国货运航空",
     "url": "https://ckair.com/join-us.html",
     "method": "static",
-    "ok": true,
-    "status": 200,
-    "note": "静态抓取成功",
+    "ok": false,
+    "status": null,
+    "note": "ConnectionError: HTTPSConnectionPool(host='ckair.com', port=443): Max retries exceeded with url: ",
     "candidates": 0
   },
   {
@@ -237,9 +237,9 @@
     "name": "西安咸阳国际机场",
     "url": "https://www.xianairport.com/",
     "method": "js",
-    "ok": true,
-    "status": 200,
-    "note": "抓取成功",
+    "ok": false,
+    "status": null,
+    "note": "SSLError: HTTPSConnectionPool(host='www.xianairport.com', port=443): Max retries exceeded ",
     "candidates": 0
   },
   {
@@ -291,9 +291,9 @@
     "name": "南京禄口国际机场",
     "url": "http://www.njairport.com/",
     "method": "js",
-    "ok": true,
-    "status": 200,
-    "note": "抓取成功",
+    "ok": false,
+    "status": null,
+    "note": "ConnectTimeout: HTTPSConnectionPool(host='capost.com', port=443): Max retries exceeded with url:",
     "candidates": 0
   },
   {
@@ -570,9 +570,9 @@
     "name": "澳门国际机场",
     "url": "https://www.macau-airport.com/careers",
     "method": "js",
-    "ok": false,
-    "status": null,
-    "note": "ReadTimeout: HTTPSConnectionPool(host='www.macau-airport.com', port=443): Read timed out. (re",
+    "ok": true,
+    "status": 200,
+    "note": "抓取成功",
     "candidates": 0
   },
   {
