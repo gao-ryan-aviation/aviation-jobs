@@ -167,7 +167,7 @@
     "method": "js",
     "ok": true,
     "status": 200,
-    "note": "抓取成功",
+    "note": "经阅读代理渲染",
     "candidates": 0
   },
   {
@@ -192,9 +192,9 @@
     "name": "深圳宝安国际机场",
     "url": "https://www.szairport.com/",
     "method": "js",
-    "ok": true,
-    "status": 200,
-    "note": "抓取成功",
+    "ok": false,
+    "status": null,
+    "note": "ConnectTimeout: HTTPSConnectionPool(host='www.szairport.com', port=443): Max retries exceeded wi",
     "candidates": 0
   },
   {
@@ -210,10 +210,10 @@
     "name": "杭州萧山国际机场",
     "url": "https://www.hzairport.com/",
     "method": "static",
-    "ok": false,
-    "status": null,
-    "note": "ConnectionError: HTTPSConnectionPool(host='www.hzairport.com', port=443): Max retries exceeded wi",
-    "candidates": 0
+    "ok": true,
+    "status": 200,
+    "note": "静态抓取成功",
+    "candidates": 1
   },
   {
     "name": "重庆江北国际机场",
@@ -273,9 +273,9 @@
     "name": "武汉天河国际机场",
     "url": "http://www.hbairport.com/",
     "method": "js",
-    "ok": false,
-    "status": null,
-    "note": "ConnectionError: HTTPConnectionPool(host='www.hbairport.com', port=80): Max retries exceeded with",
+    "ok": true,
+    "status": 200,
+    "note": "抓取成功",
     "candidates": 0
   },
   {
@@ -419,7 +419,7 @@
     "method": "js",
     "ok": false,
     "status": null,
-    "note": "ReadTimeout: HTTPSConnectionPool(host='jobs.klm.com', port=443): Read timed out. (read timeou",
+    "note": "ConnectTimeout: HTTPSConnectionPool(host='jobs.klm.com', port=443): Max retries exceeded with ur",
     "candidates": 0
   },
   {
@@ -660,9 +660,9 @@
     "name": "苏黎世机场",
     "url": "https://www.zurich-airport.com/the-company/careers",
     "method": "js",
-    "ok": true,
-    "status": 200,
-    "note": "抓取成功",
+    "ok": false,
+    "status": null,
+    "note": "HTTP 403",
     "candidates": 0
   },
   {
@@ -768,9 +768,9 @@
     "name": "航空英才网",
     "url": "http://www.airyc.cn/",
     "method": "js",
-    "ok": false,
-    "status": null,
-    "note": "ConnectionError: HTTPConnectionPool(host='www.airyc.cn', port=80): Max retries exceeded with url:",
+    "ok": true,
+    "status": 200,
+    "note": "抓取成功",
     "candidates": 0
   },
   {
